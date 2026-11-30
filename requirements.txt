@@ -1,4 +1,4 @@
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
 idna==3.20
 PyATEMMax==1.0b9
 Send2Trash==2.2.0
