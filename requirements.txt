@@ -4,6 +4,6 @@ PyATEMMax==1.0b9
 Send2Trash==2.2.0
 six==1.17.0
 tenacity==9.2.1
-urllib3==2.8.0
+urllib3==2.8.1
 wcwidth==0.9.6
 webencodings==0.6.1
